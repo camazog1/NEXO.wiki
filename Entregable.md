@@ -27,3 +27,10 @@ El proyecto abarca el desarrollo de una tienda en línea con funcionalidades cla
 - Facilita el acceso a productos de calidad sin necesidad de tiendas físicas.  
 - Ofrece un proceso de compra rápido y seguro.  
 - Plataforma escalable y adaptable a futuras mejoras.  
+
+
+## 3. Diagrama de clases
+<img width="1039" alt="Captura de pantalla 2025-03-15 a las 10 57 44 a  m" src="https://github.com/user-attachments/assets/6aa7fe14-086e-4f0a-afda-5043de9897c6" />
+
+
+## 4. Diagrama de arquitectura
