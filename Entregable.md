@@ -15,7 +15,7 @@ El proyecto abarca el desarrollo de una tienda en línea con funcionalidades cla
 - Filtros y búsqueda avanzada para mejorar la experiencia del usuario.  
 - Proceso de compra seguro con integración de pagos.  
 - Sistema de gestión de usuarios y autenticación.  
-- Diseño adaptable para dispositivos móviles y escritorio.  
+
 
 ### **Actores Involucrados**  
 - **Usuarios/Clientes**: Personas interesadas en comprar ropa deportiva.  
