@@ -34,3 +34,5 @@ El proyecto abarca el desarrollo de una tienda en línea con funcionalidades cla
 
 
 ## 4. Diagrama de arquitectura
+<img width="911" alt="Captura de pantalla 2025-03-15 a las 11 14 26 a  m" src="https://github.com/user-attachments/assets/f6f97747-3a4c-49f4-9b65-87fa89b1566e" />
+
