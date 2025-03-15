@@ -6,7 +6,8 @@ Esta guía define las convenciones de codificación para garantizar un código l
 ## 2. Nombres de Variables y Clases  
 - Usar **snake_case** para variables y funciones (`nombre_variable`).  
 - Usar **PascalCase** para clases (`NombreClase`).  
-- Usar nombres descriptivos y evitar abreviaciones innecesarias.  
+- Usar nombres descriptivos y evitar abreviaciones innecesarias.
+- Escribir el nombre de las variables en inglés.  
 
 ## 3. Formato y Organización  
 - Usar indentación de 3 espacios. 
