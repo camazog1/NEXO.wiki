@@ -3,7 +3,10 @@
 ## 1. Reglas Generales  
 - Todo código debe seguir la **Guía de Estilo de Programación**.  
 - Todo nuevo desarrollo debe incluir pruebas básicas para su validación.  
-- El código debe ser modular y reutilizable.  
+- El código debe ser modular y reutilizable.
+- Mantener el código lo mas simple posible.
+- No repetir funciones.
+- Cada función debe tener un solo objetivo, y debe estar claramente definido.
 
 ## 2. Modelos  
 - Cada modelo debe extender de `models.Model`.  
