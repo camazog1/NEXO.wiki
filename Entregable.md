@@ -1,4 +1,4 @@
-# NEXO - E-commerce de Ropa Interior Masculina y Ropa Deportiva  
+# NEXO - E-commerce de Ropa Interior Masculina 
 
 ## 1. Logo del Equipo  
 <img width="279" alt="Captura de pantalla 2025-03-15 a las 10 49 35 a  m" src="https://github.com/user-attachments/assets/70524d34-754b-46ec-baed-2a74697b3c3a" />
