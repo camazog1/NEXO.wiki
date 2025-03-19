@@ -6,7 +6,7 @@
 ## 2. Modelo Verbal Definitivo  
 
 ### **Descripción del Proyecto**  
-**NEXO** es un e-commerce especializado en la venta de  **ropa deportiva**. Su objetivo es ofrecer una plataforma moderna, intuitiva y segura, permitiendo a los clientes explorar y comprar productos de manera eficiente.  
+**NEXO** es un e-commerce especializado en la venta de  **ropa interior masculina**. Su objetivo es ofrecer una plataforma moderna, intuitiva y segura, permitiendo a los clientes explorar y comprar productos de manera eficiente.  
 
 
 ### **Alcance del Proyecto**  
