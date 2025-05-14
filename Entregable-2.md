@@ -57,6 +57,7 @@ Y utilizamos report_factory para crear el generador adecuado según el formato s
 El sistema fue desplegado utilizando Docker en AWS (Amazon Web Services). Se construyó una imagen Docker personalizada y se implementó en una instancia EC2. La base de datos se gestiona a través de un RDS (MySQL) ubicado en una subred privada, accesible únicamente desde la instancia EC2 por motivos de seguridad. Los archivos compartidos, como imágenes, se almacenan en EFS (Elastic File System) para asegurar su disponibilidad entre instancias. La instancia EC2 está protegida mediante un grupo de seguridad, conectada a un balanceador de carga (ELB) y forma parte de un grupo de autoescalado con un máximo de dos instancias.
 
 ![Arquitectura](https://i.ibb.co/nNzSBqKR/NEXO-Architecture-in-AWS.png)
+https://i.ibb.co/nNzSBqKR/NEXO-Architecture-in-AWS.png
 
 ---
 
