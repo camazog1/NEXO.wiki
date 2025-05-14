@@ -8,6 +8,8 @@ Pedro Saldarriaga, Carlos Mazo.
 
 [[Entregable]]
 
+[[Entregable 2]]
+
 [[Guia de estilo de programación]]
 
 [[Reglas de programación]]
